@@ -264,8 +264,7 @@ const competitions = [
     tags: ["Astronomia", "Internacional", "EM"],
     anos: anos("1EM"),
     disclaimers: ["Classificação necessária"],
-    description:
-      "Olimpíada internacional de astronomia e astrofísica.",
+    description: "Olimpíada internacional de astronomia e astrofísica.",
     site: "https://site.oba.org.br/ioaa",
   },
   {
@@ -274,8 +273,7 @@ const competitions = [
     tags: ["Economia", "Ciências humanas e sociais", "Internacional", "EM"],
     anos: anos("9EF"),
     disclaimers: ["Classificação necessária"],
-    description:
-      "Olimpíada internacional de economia, finanças e negócios.",
+    description: "Olimpíada internacional de economia, finanças e negócios.",
     site: "https://ieo-official.org/",
   },
   {
@@ -335,8 +333,88 @@ const competitions = [
     anos: anos("1EM"),
     disclaimers: ["Classificação necessária"],
     description:
-      "Olimpíada internacional de física para estudantes do ensino médio.",
+      "Olimpíada internacional de inteligência artificial para estudantes do ensino médio.",
     site: "https://www.ipho-new.org/",
+  },
+  {
+    id: "oibf",
+    name: "Olimpíada Ibero-Americana de Física",
+    tags: ["Física", "Internacional", "EM"],
+    anos: anos("1EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Olimpíada de física para estudantes do ensino médio dos países ibero-americanos, com provas teórica e experimental.",
+    site: "https://www.oibf.org/",
+  },
+  {
+    id: "olaa",
+    name: "Olimpíada Latino-Americana de Astronomia e Astronáutica",
+    tags: ["Astronomia", "Internacional", "EM"],
+    anos: anos("1EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Olimpíada latino-americana com provas teóricas, observacionais e de lançamento de foguetes, individuais e em grupo.",
+    site: "https://sistema.oba.org.br/sisglob/sisglob_arquivos/OLAA/I%20olaa/reglamento.pdf",
+  },
+  {
+    id: "oim",
+    name: "Olimpíada Ibero-Americana de Matemática",
+    tags: ["Matemática", "Internacional", "EM"],
+    anos: anos("1EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Olimpíada de matemática para estudantes pré-universitários dos países ibero-americanos, com seis problemas em dois dias de prova.",
+    site: "https://www.oma.org.ar/",
+  },
+  {
+    id: "conesul",
+    name: "Olimpíada de Matemática do Cone Sul",
+    tags: ["Matemática", "Internacional", "EF II", "EM"],
+    anos: anos("9EF", "2EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Competição de matemática para estudantes de até 16 anos de oito países do sul da América do Sul.",
+    site: "https://www.obm.org.br/como-se-preparar/provas-e-gabaritos/",
+  },
+  {
+    id: "omcplp",
+    name: "Olimpíada de Matemática da Comunidade dos Países de Língua Portuguesa",
+    tags: ["Matemática", "Internacional", "EM"],
+    anos: anos("1EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Olimpíada de matemática que reúne estudantes de oito países lusófonos e aproxima os países da comunidade.",
+    site: "https://www.fc.up.pt/olimpcplp2017/regulamento.pdf",
+  },
+  {
+    id: "oiab",
+    name: "Olimpíada Ibero-Americana de Biologia",
+    tags: ["Biologia", "Internacional", "EM"],
+    anos: anos("1EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Olimpíada de biologia para estudantes do ensino médio dos países ibero-americanos, com provas teóricas e experimentais.",
+    site: "https://oiab-brasil2026.butantan.gov.br/",
+  },
+  {
+    id: "oii",
+    name: "Olimpíada Ibero-Americana de Informática",
+    tags: ["Informática", "Tecnologia", "Programação", "Internacional", "EM"],
+    anos: anos("1EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Competição online de programação em que estudantes resolvem problemas algorítmicos em uma única rodada.",
+    site: "https://www.iberoinformatica.org/",
+  },
+  {
+    id: "oiaq",
+    name: "Olimpíada Ibero-Americana de Química",
+    tags: ["Química", "Internacional", "EM"],
+    anos: anos("1EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Olimpíada de química para estudantes pré-universitários dos países ibero-americanos, com provas teórica e experimental.",
+    site: "http://olimpiada.pucp.edu.pe/iberoamericana-quimica-2017/sobre-el-evento/reglamento/",
   },
 ];
 
