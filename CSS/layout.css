@@ -43,6 +43,23 @@
   justify-self: center;
 }
 
+.impact-box {
+  background-color: var(--color-orange);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  width: 100%;
+  /* Centraliza o conteúdo em até 1100px sem precisar de um wrapper no HTML */
+  padding: 80px max(40px, calc((100% - 1100px) / 2));
+}
+
+.impact-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
 /* SIDEBAR */
 
 #sidebar {
@@ -126,13 +143,27 @@
     justify-content: center;
   }
 
-  .workplace > .slot:has(#calendar) { grid-area: calendario; }
-  .workplace > .slot:has(#pomodoro) { grid-area: pomodoro; }
-  .workplace > .slot:has(#toDoList) { grid-area: tarefas; }
-  .workplace > .slot:has(#notepad) { grid-area: notas; }
-  .workplace > .slot:has(#studyTime) { grid-area: tempo; }
-  .workplace > .slot:has(#goals) { grid-area: metas; }
-  .workplace > .slot:has(#performance) { grid-area: grafico; }
+  .workplace > .slot:has(#calendar) {
+    grid-area: calendario;
+  }
+  .workplace > .slot:has(#pomodoro) {
+    grid-area: pomodoro;
+  }
+  .workplace > .slot:has(#toDoList) {
+    grid-area: tarefas;
+  }
+  .workplace > .slot:has(#notepad) {
+    grid-area: notas;
+  }
+  .workplace > .slot:has(#studyTime) {
+    grid-area: tempo;
+  }
+  .workplace > .slot:has(#goals) {
+    grid-area: metas;
+  }
+  .workplace > .slot:has(#performance) {
+    grid-area: grafico;
+  }
 
   /* Os cartões preenchem o espaço da grade (os que têm botões descontam a linha deles) */
   .workplace :is(#calendar, #pomodoro, #toDoList, #studyTime, #goals) {
@@ -208,6 +239,11 @@
 
   .innerBanner {
     padding: 40px 60px;
+  }
+
+  .impact-box {
+    gap: 20px;
+    padding: 60px 48px;
   }
 
   .sections .openSct {
@@ -292,6 +328,13 @@
 
   .sections .openSct {
     width: 100%;
+  }
+
+  /* IMPACT BOX */
+  .impact-box {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 40px 20px;
   }
 
   /* FOOTER */

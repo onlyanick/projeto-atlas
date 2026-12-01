@@ -289,13 +289,6 @@
   border-radius: 15px;
 }
 
-.startCard {
-  max-width: 300px;
-  background-position: top;
-  background-size: contain;
-  background-repeat: no-repeat;
-}
-
 #startCard1 {
   background-image:
     var(--brand-gradient-card), url("../0Imagens/instituto-ponte-logo.png");
@@ -322,18 +315,72 @@
   padding-top: 23%;
   transition: transform 0.3s ease;
   border-radius: 16px;
+  max-width: 300px;
+  background-position: top;
+  background-size: contain;
+  background-repeat: no-repeat;
 }
 
 .startCard:hover {
   transform: scale(1.05);
 }
 
-.startCard p {
+.startCard h3{
+  color: var(--color-blue-light);
+}
+
+.startCard p{
   color: var(--color-blue-light);
   width: 100%;
   margin-top: auto;
   padding-bottom: 70px;
   text-align: center;
+}
+
+/* IMPACT BOX */
+
+.impact-block {
+  background-color: #fffaf2;
+  border-radius: 16px;
+  padding: 36px 28px;
+  box-shadow: 0 12px 28px rgba(138, 82, 0, 0.28);
+}
+
+.impact-box h3 {
+  color: var(--color-indigo);
+  font-size: clamp(2.75rem, 5vw, 3.75rem);
+  font-weight: 700;
+  line-height: 1;
+  margin: 0;
+}
+
+.impact-box p:first-of-type {
+  color: var(--color-navy);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+.impact-box p:first-of-type::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 3px;
+  margin: 14px auto 0;
+  border-radius: 2px;
+  background-color: var(--color-orange);
+}
+
+/* Descrição */
+.impact-box p:last-of-type {
+  margin-top: 14px;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.impact-box i {
+  font-style: normal;
+  color: #4a4f57;
 }
 
 /* CARDS GRID */
@@ -380,7 +427,6 @@
   color: var(--color-navy);
 }
 
-.startCard h3,
 .card h3 {
   color: var(--color-navy);
 }
@@ -1723,35 +1769,65 @@ fieldset input {
 /* Contagem automática de nós (ramo antes da liga, ou ramo depois dela).
    Ordem crescente importa: vale o último que casar. Vai até 16 nós. */
 .mapa-ramo:has(> :nth-child(2)) + .mapa-liga,
-.mapa-liga:has(+ .mapa-ramo > :nth-child(2)) { --n: 2; }
+.mapa-liga:has(+ .mapa-ramo > :nth-child(2)) {
+  --n: 2;
+}
 .mapa-ramo:has(> :nth-child(3)) + .mapa-liga,
-.mapa-liga:has(+ .mapa-ramo > :nth-child(3)) { --n: 3; }
+.mapa-liga:has(+ .mapa-ramo > :nth-child(3)) {
+  --n: 3;
+}
 .mapa-ramo:has(> :nth-child(4)) + .mapa-liga,
-.mapa-liga:has(+ .mapa-ramo > :nth-child(4)) { --n: 4; }
+.mapa-liga:has(+ .mapa-ramo > :nth-child(4)) {
+  --n: 4;
+}
 .mapa-ramo:has(> :nth-child(5)) + .mapa-liga,
-.mapa-liga:has(+ .mapa-ramo > :nth-child(5)) { --n: 5; }
+.mapa-liga:has(+ .mapa-ramo > :nth-child(5)) {
+  --n: 5;
+}
 .mapa-ramo:has(> :nth-child(6)) + .mapa-liga,
-.mapa-liga:has(+ .mapa-ramo > :nth-child(6)) { --n: 6; }
+.mapa-liga:has(+ .mapa-ramo > :nth-child(6)) {
+  --n: 6;
+}
 .mapa-ramo:has(> :nth-child(7)) + .mapa-liga,
-.mapa-liga:has(+ .mapa-ramo > :nth-child(7)) { --n: 7; }
+.mapa-liga:has(+ .mapa-ramo > :nth-child(7)) {
+  --n: 7;
+}
 .mapa-ramo:has(> :nth-child(8)) + .mapa-liga,
-.mapa-liga:has(+ .mapa-ramo > :nth-child(8)) { --n: 8; }
+.mapa-liga:has(+ .mapa-ramo > :nth-child(8)) {
+  --n: 8;
+}
 .mapa-ramo:has(> :nth-child(9)) + .mapa-liga,
-.mapa-liga:has(+ .mapa-ramo > :nth-child(9)) { --n: 9; }
+.mapa-liga:has(+ .mapa-ramo > :nth-child(9)) {
+  --n: 9;
+}
 .mapa-ramo:has(> :nth-child(10)) + .mapa-liga,
-.mapa-liga:has(+ .mapa-ramo > :nth-child(10)) { --n: 10; }
+.mapa-liga:has(+ .mapa-ramo > :nth-child(10)) {
+  --n: 10;
+}
 .mapa-ramo:has(> :nth-child(11)) + .mapa-liga,
-.mapa-liga:has(+ .mapa-ramo > :nth-child(11)) { --n: 11; }
+.mapa-liga:has(+ .mapa-ramo > :nth-child(11)) {
+  --n: 11;
+}
 .mapa-ramo:has(> :nth-child(12)) + .mapa-liga,
-.mapa-liga:has(+ .mapa-ramo > :nth-child(12)) { --n: 12; }
+.mapa-liga:has(+ .mapa-ramo > :nth-child(12)) {
+  --n: 12;
+}
 .mapa-ramo:has(> :nth-child(13)) + .mapa-liga,
-.mapa-liga:has(+ .mapa-ramo > :nth-child(13)) { --n: 13; }
+.mapa-liga:has(+ .mapa-ramo > :nth-child(13)) {
+  --n: 13;
+}
 .mapa-ramo:has(> :nth-child(14)) + .mapa-liga,
-.mapa-liga:has(+ .mapa-ramo > :nth-child(14)) { --n: 14; }
+.mapa-liga:has(+ .mapa-ramo > :nth-child(14)) {
+  --n: 14;
+}
 .mapa-ramo:has(> :nth-child(15)) + .mapa-liga,
-.mapa-liga:has(+ .mapa-ramo > :nth-child(15)) { --n: 15; }
+.mapa-liga:has(+ .mapa-ramo > :nth-child(15)) {
+  --n: 15;
+}
 .mapa-ramo:has(> :nth-child(16)) + .mapa-liga,
-.mapa-liga:has(+ .mapa-ramo > :nth-child(16)) { --n: 16; }
+.mapa-liga:has(+ .mapa-ramo > :nth-child(16)) {
+  --n: 16;
+}
 
 /* Nós */
 .comp-card {
