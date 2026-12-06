@@ -415,6 +415,95 @@ const competitions = [
     description:
       "Olimpíada de química para estudantes pré-universitários dos países ibero-americanos, com provas teórica e experimental.",
     site: "http://olimpiada.pucp.edu.pe/iberoamericana-quimica-2017/sobre-el-evento/reglamento/",
+  },{
+    id: "pagmo",
+    name: "Olimpíada Pan-Americana de Matemática para Garotas",
+    tags: ["Matemática", "Internacional", "EF II", "EM"],
+    anos: anos("8EF", "2EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Olimpíada de matemática exclusiva para meninas das Américas, com prova de demonstração em dois dias.",
+    site: "https://pagmo.mat.uc.cl/",
+  },
+  {
+    id: "egmo",
+    name: "European Girls' Mathematical Olympiad",
+    tags: ["Matemática", "Internacional", "EF II", "EM"],
+    anos: anos("9EF", "3EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Olimpíada de matemática exclusiva para meninas, no formato da IMO, com equipes convidadas de outros continentes.",
+    site: "https://www.egmo.org/",
+  },
+  {
+    id: "egoi",
+    name: "European Girls' Olympiad in Informatics",
+    tags: ["Informática", "Tecnologia", "Programação", "Internacional", "EM"],
+    anos: anos("1EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Competição de programação e algoritmos exclusiva para meninas, no estilo da IOI.",
+    site: "https://egoi.org/",
+  },
+  {
+    id: "imcho",
+    name: "Olimpíada Internacional de Química Mendeleev",
+    tags: ["Química", "Internacional", "EM"],
+    anos: anos("1EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Uma das mais antigas olimpíadas de química do mundo, com duas rodadas teóricas e uma experimental.",
+    site: "https://mendeleevolympiad.org/eng",
+  },
+  {
+    id: "om",
+    name: "Olimpíada de Maio",
+    tags: ["Matemática", "Internacional", "EF II", "EM"],
+    anos: anos("6EF", "1EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Olimpíada ibero-americana de matemática por correspondência, com dois níveis para estudantes de até 13 e de até 15 anos.",
+    site: "https://www.oma.org.ar/",
+  },
+  {
+    id: "apmo",
+    name: "Asian Pacific Mathematics Olympiad",
+    tags: ["Matemática", "Internacional", "EM"],
+    anos: anos("1EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Olimpíada de matemática dos países da orla do Pacífico, com cinco problemas em quatro horas, aplicada em cada país.",
+    site: "https://apmo-official.org/",
+  },
+  {
+    id: "nbpho",
+    name: "Nordic-Baltic Physics Olympiad",
+    tags: ["Física", "Internacional", "EM"],
+    anos: anos("1EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Olimpíada de física realizada em Tallinn, na Estônia, com provas teórica e experimental e participação de equipes convidadas.",
+    site: "https://nbpho.ee/",
+  },
+  {
+    id: "rmm",
+    name: "Romanian Masters of Mathematics",
+    tags: ["Matemática", "Internacional", "EM"],
+    anos: anos("1EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Competição por convite realizada em Bucareste que reúne algumas das equipes mais fortes da IMO.",
+    site: "https://rmms.lbi.ro/",
+  },
+  {
+    id: "eupho",
+    name: "European Physics Olympiad",
+    tags: ["Física", "Internacional", "EM"],
+    anos: anos("1EM"),
+    disclaimers: ["Classificação necessária"],
+    description:
+      "Olimpíada de física inspirada na IPhO, com problemas teóricos e experimentais curtos e equipes convidadas de outros continentes.",
+    site: "https://www.gu.se/en/event/european-physics-olympiad-2026",
   },
 ];
 
